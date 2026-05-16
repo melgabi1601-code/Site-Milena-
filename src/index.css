@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #d4af37;
+}
+
+body { font-family: 'Manrope', sans-serif; background-color: #0a0a0a; }
+h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; }
+
+.gradient-gold { background: linear-gradient(135deg, #d4af37 0%, #f4d03f 50%, #d4af37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+@keyframes pulse-scale { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.05); opacity: 0.9; } }
+.pulse-animate { animation: pulse-scale 2s ease-in-out infinite; }
+
+@keyframes marquee { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+.marquee { display: flex; animation: marquee 20s linear infinite; white-space: nowrap; padding: 1rem 0; }
+.marquee-item { margin: 0 2rem; font-size: 1rem; color: #d4af37; font-weight: 600; flex-shrink: 0; }
+
+html { scroll-behavior: smooth; }
